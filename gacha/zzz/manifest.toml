@@ -9,6 +9,7 @@ data_folder = "ZenlessZoneZero_Data"
 
 [config]
 voice_dir = "StreamingAssets/Audio/Windows/Full"
+game_voice_dirs = ["Persistent/Audio/Windows/Full"]
 voice_locales = [
     { id = "en-us", label = "English", short = "EN", folder_name = "En" },
     { id = "ja-jp", label = "Japanese", short = "JP", folder_name = "Jp" },
