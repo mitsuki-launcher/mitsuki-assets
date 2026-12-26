@@ -34,6 +34,7 @@ impl PackDef {
             id: id.to_string(),
             installed,
             paths,
+            ..PackFiles::default()
         })
     }
 }

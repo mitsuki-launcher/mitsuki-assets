@@ -34,6 +34,7 @@ pub fn files(game: &Game, config: &Config) -> Result<Vec<PackFiles>> {
                 id: voice.id.clone(),
                 installed: folder::list(&dir)?.is_some(),
                 paths: vec![dir],
+                ..PackFiles::default()
             })
         })
         .collect()

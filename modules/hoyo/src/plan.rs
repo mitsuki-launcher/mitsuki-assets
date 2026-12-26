@@ -1,4 +1,4 @@
-use std::iter;
+use std::{iter, slice};
 
 use mitsuki_module::anyhow::{Context, Result};
 use mitsuki_module::plan::{Chunk, File, Hash, Job, Original, PatchSet, PatchedFile, Plan};
@@ -8,6 +8,7 @@ use crate::api::{self, BuildPart, Package, PatchPart, Region};
 use crate::blacklist::Blacklist;
 use crate::channel;
 use crate::proto::{BuildManifest, PatchManifest};
+use crate::voices::Voices;
 
 const DIRECTORY: i32 = 64;
 const WRITTEN_LAST: &str = "globalgamemanagers";
@@ -53,6 +54,17 @@ pub fn plan(game: &Game, job: &Job) -> Result<Option<Plan>> {
             patches(&region, package, from, packs)
         }
     }?;
+    if let Some(plan) = planned.as_mut() {
+        let added = match job {
+            Job::Install { packs } => packs,
+            Job::AddPack { pack } => slice::from_ref(pack),
+            _ => &[],
+        };
+        if !added.is_empty() {
+            plan.writes
+                .extend(Voices::of(game)?.list_with(game, added)?);
+        }
+    }
     if let Some(plan) = planned.as_mut()
         && !matches!(job, Job::AddPack { .. })
     {

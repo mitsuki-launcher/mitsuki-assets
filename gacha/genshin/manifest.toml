@@ -7,11 +7,20 @@ module = "hoyo"
 
 [config]
 voice_dir = "StreamingAssets/AudioAssets"
+game_voice_dirs = ["Persistent/AudioAssets"]
+voice_list = "Persistent/audio_lang_14"
 voice_locales = [
     { id = "en-us", label = "English", short = "EN", folder_name = "English(US)" },
     { id = "ja-jp", label = "Japanese", short = "JP", folder_name = "Japanese" },
     { id = "ko-kr", label = "Korean", short = "KR", folder_name = "Korean" },
     { id = "zh-cn", label = "Chinese", short = "CN", folder_name = "Chinese" },
+]
+pulls_banners = [
+    { id = "301", name = "Character Event", hard_pity = 90 },
+    { id = "302", name = "Weapon Event", hard_pity = 80 },
+    { id = "500", name = "Chronicled", hard_pity = 90 },
+    { id = "200", name = "Wanderlust", hard_pity = 90 },
+    { id = "100", name = "Beginner", hard_pity = 90 },
 ]
 
 [options.fpsunlock]
@@ -36,6 +45,7 @@ label = "Global"
 exe = "GenshinImpact.exe"
 data_folder = "GenshinImpact_Data"
 config.biz_id = "gopR6Cufr3"
+config.pulls_history_url = "https://public-operation-hk4e-sg.hoyoverse.com/gacha_info/api"
 
 [editions.china]
 label = "China"
