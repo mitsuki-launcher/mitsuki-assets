@@ -1,8 +1,8 @@
 use kit::de;
 use kit::path::join;
-use omikuji_module::Game;
-use omikuji_module::anyhow::{Context, Result};
-use omikuji_module::http::Request;
+use mitsuki_module::Game;
+use mitsuki_module::anyhow::{Context, Result};
+use mitsuki_module::http::Request;
 use serde::Deserialize;
 use serde::de::DeserializeOwned;
 use serde_json::json;

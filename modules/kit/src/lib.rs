@@ -1,7 +1,7 @@
 //! Helpers shared by the modules in this workspace.
 //!
-//! Anything more than one module needs goes here instead of the [`omikuji_module`] contract.
-//! A new helper here never needs an Omikuji release.
+//! Anything more than one module needs goes here instead of the [`mitsuki_module`] contract.
+//! A new helper here never needs an Mitsuki release.
 
 #[cfg(feature = "crypto")]
 pub mod crypto;

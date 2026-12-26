@@ -1,11 +1,11 @@
 use std::iter;
 
 use kit::path::join;
-use omikuji_module::Game;
-use omikuji_module::anyhow::{Result, bail};
-use omikuji_module::files::FileRef;
-use omikuji_module::guest::log;
-use omikuji_module::plan::{Build, File, Hash, Job, Plan, Source};
+use mitsuki_module::Game;
+use mitsuki_module::anyhow::{Result, bail};
+use mitsuki_module::files::FileRef;
+use mitsuki_module::guest::log;
+use mitsuki_module::plan::{Build, File, Hash, Job, Plan, Source};
 
 use crate::api::{FileList, Index, Pack, Patch, Resource};
 

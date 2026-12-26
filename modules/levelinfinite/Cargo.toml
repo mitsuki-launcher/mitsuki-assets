@@ -13,7 +13,7 @@ cbc.workspace = true
 kit.workspace = true
 lz4_flex = { version = "0.14", default-features = false, features = ["std", "safe-decode"] }
 lzma-rs = "0.3"
-omikuji-module.workspace = true
+mitsuki-module.workspace = true
 prost.workspace = true
 ruzstd.workspace = true
 serde.workspace = true

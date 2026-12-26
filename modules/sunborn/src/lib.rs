@@ -9,12 +9,12 @@ use std::collections::BTreeMap;
 
 use kit::version::{dotversion, first};
 use kit::zip::{Part, RemoteZip};
-use omikuji_module::anyhow::Result;
-use omikuji_module::files::Files;
-use omikuji_module::packs::{PackFiles, PackSet};
-use omikuji_module::plan::{Job, Plan};
-use omikuji_module::showcase::{Background, News};
-use omikuji_module::{Abilities, Game, GameModule, InstallSize, Update, export};
+use mitsuki_module::anyhow::Result;
+use mitsuki_module::files::Files;
+use mitsuki_module::packs::{PackFiles, PackSet};
+use mitsuki_module::plan::{Job, Plan};
+use mitsuki_module::showcase::{Background, News};
+use mitsuki_module::{Abilities, Game, GameModule, InstallSize, Update, export};
 
 use api::Config;
 use local::GameConfig;

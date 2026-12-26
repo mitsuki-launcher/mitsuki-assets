@@ -25,7 +25,7 @@ required = true
 
 [options.shmwrap.companion]
 name = "shmwrap"
-repo = "https://github.com/omikuji-launcher/omikuji-companions"
+repo = "https://github.com/mitsuki-launcher/mitsuki-companions"
 exe = "shmwrap.exe"
 when = "wrap"
 args = ["${game_args}"]

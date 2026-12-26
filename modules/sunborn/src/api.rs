@@ -1,7 +1,7 @@
 use kit::path::join;
-use omikuji_module::Game;
-use omikuji_module::anyhow::{Context, Result, bail};
-use omikuji_module::http::Request;
+use mitsuki_module::Game;
+use mitsuki_module::anyhow::{Context, Result, bail};
+use mitsuki_module::http::Request;
 use serde::Deserialize;
 use serde::de::DeserializeOwned;
 

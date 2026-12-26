@@ -1,8 +1,8 @@
 use kit::path::join;
-use omikuji_module::Game;
-use omikuji_module::anyhow::Result;
-use omikuji_module::folder;
-use omikuji_module::packs::{Pack, PackFiles, PackKind, PackSet};
+use mitsuki_module::Game;
+use mitsuki_module::anyhow::Result;
+use mitsuki_module::folder;
+use mitsuki_module::packs::{Pack, PackFiles, PackKind, PackSet};
 use serde::Deserialize;
 
 #[derive(Deserialize)]

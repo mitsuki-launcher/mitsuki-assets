@@ -1,9 +1,9 @@
 use std::collections::{HashMap, HashSet};
 
 use kit::path::join;
-use omikuji_module::Game;
-use omikuji_module::anyhow::Result;
-use omikuji_module::folder;
+use mitsuki_module::Game;
+use mitsuki_module::anyhow::Result;
+use mitsuki_module::folder;
 use serde::{Deserialize, Serialize};
 
 use crate::api::Resource;

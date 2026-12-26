@@ -1,8 +1,8 @@
 use std::collections::HashMap;
 
-use omikuji_module::anyhow::{Context, Result};
-use omikuji_module::folder;
-use omikuji_module::plan::{File, Hash, Plan, Source};
+use mitsuki_module::anyhow::{Context, Result};
+use mitsuki_module::folder;
+use mitsuki_module::plan::{File, Hash, Plan, Source};
 
 /// The total size of the files that are missing from the game folder or have another size there.
 /// Each folder is listed once however many files it holds.

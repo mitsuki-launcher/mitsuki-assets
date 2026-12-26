@@ -1,6 +1,6 @@
 # Gachas
 
-One folder per game. `index.toml` lists the folders Omikuji fetches and their order is the order of the store page
+One folder per game. `index.toml` lists the folders Mitsuki fetches and their order is the order of the store page
 
 A game whose publisher already has a [module](../modules/README.md) only needs a folder here
 
@@ -78,7 +78,7 @@ A companion comes from the releases of a repo (`repo`) or from this repo (`file`
 ```toml
 [options.shmwrap.companion]
 name = "shmwrap"
-repo = "https://github.com/omikuji-launcher/omikuji-companions"
+repo = "https://github.com/mitsuki-launcher/mitsuki-companions"
 exe = "shmwrap.exe"
 when = "wrap"
 args = ["${game_args}"]
@@ -98,4 +98,4 @@ color = "error"
 
 It needs an `[actions.sign_out.companion]` too, same fields as above
 
-Everything else about the format is in the [docs](https://github.com/omikuji-launcher/omikuji/blob/master/docs/site/src/dev/gacha.md)
+Everything else about the format is in the [docs](https://github.com/mitsuki-launcher/mitsuki/blob/master/docs/site/src/dev/gacha.md)

@@ -3,13 +3,13 @@ mod showcase;
 
 use kit::gzip::gunzip;
 use kit::path::windows;
-use omikuji_module::anyhow::{Context, Result};
-use omikuji_module::files::Files;
-use omikuji_module::folder;
-use omikuji_module::packs::Effect;
-use omikuji_module::plan::{Build, Job, Plan, Source, TextFile};
-use omikuji_module::showcase::{Background, News};
-use omikuji_module::{Abilities, Game, GameModule, InstallSize, Update, export};
+use mitsuki_module::anyhow::{Context, Result};
+use mitsuki_module::files::Files;
+use mitsuki_module::folder;
+use mitsuki_module::packs::Effect;
+use mitsuki_module::plan::{Build, Job, Plan, Source, TextFile};
+use mitsuki_module::showcase::{Background, News};
+use mitsuki_module::{Abilities, Game, GameModule, InstallSize, Update, export};
 
 use api::{Config, VERSION_FILE};
 

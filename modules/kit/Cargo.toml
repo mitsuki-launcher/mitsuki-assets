@@ -13,7 +13,7 @@ base64 = { workspace = true, optional = true }
 cbc = { workspace = true, optional = true }
 md-5 = { workspace = true, optional = true }
 miniz_oxide.workspace = true
-omikuji-module.workspace = true
+mitsuki-module.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 time = { version = "0.3", default-features = false }

@@ -10,14 +10,14 @@ use std::mem;
 use kit::path::join;
 use kit::version::{dotversion, first};
 use kit::zip::{self, RemoteZip};
-use omikuji_module::anyhow::{Context, Result, bail};
-use omikuji_module::files::Files;
-use omikuji_module::folder;
-use omikuji_module::guest::log;
-use omikuji_module::packs::Effect;
-use omikuji_module::plan::{Archive, Build, File, Hash, Job, Plan, Source};
-use omikuji_module::showcase::{Background, News};
-use omikuji_module::{Abilities, Game, GameModule, InstallSize, Update, export};
+use mitsuki_module::anyhow::{Context, Result, bail};
+use mitsuki_module::files::Files;
+use mitsuki_module::folder;
+use mitsuki_module::guest::log;
+use mitsuki_module::packs::Effect;
+use mitsuki_module::plan::{Archive, Build, File, Hash, Job, Plan, Source};
+use mitsuki_module::showcase::{Background, News};
+use mitsuki_module::{Abilities, Game, GameModule, InstallSize, Update, export};
 
 use api::{Api, Chunk, GameData, Manifest};
 

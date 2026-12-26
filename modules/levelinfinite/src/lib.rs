@@ -5,11 +5,11 @@ mod showcase;
 
 use kit::path::windows;
 use kit::plan::size_mismatch_bytes;
-use omikuji_module::anyhow::{Context, Result};
-use omikuji_module::packs::Effect;
-use omikuji_module::plan::{Job, Plan};
-use omikuji_module::showcase::{Background, News};
-use omikuji_module::{Abilities, Game, GameModule, InstallSize, Update, export};
+use mitsuki_module::anyhow::{Context, Result};
+use mitsuki_module::packs::Effect;
+use mitsuki_module::plan::{Job, Plan};
+use mitsuki_module::showcase::{Background, News};
+use mitsuki_module::{Abilities, Game, GameModule, InstallSize, Update, export};
 
 use api::{Config, Installed, LAUNCHER_FOLDER};
 

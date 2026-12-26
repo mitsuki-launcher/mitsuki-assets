@@ -9,18 +9,18 @@ use std::io::{Read, Write};
 use kit::crypto::md5_hex;
 use kit::path::join;
 use kit::zip::Part;
-use omikuji_module::Game;
-use omikuji_module::anyhow::{Context, Result, bail};
-use omikuji_module::files::{FileRef, Files};
-use omikuji_module::folder;
-use omikuji_module::plan::{Archive, Build, File, Hash, Job, Move, Plan, Source, TextFile};
+use mitsuki_module::Game;
+use mitsuki_module::anyhow::{Context, Result, bail};
+use mitsuki_module::files::{FileRef, Files};
+use mitsuki_module::folder;
+use mitsuki_module::plan::{Archive, Build, File, Hash, Job, Move, Plan, Source, TextFile};
 
 use crate::api::{Config, Release, Resource, Resources};
 use crate::gff;
 use crate::local::{GameConfig, Index, Local, data_path, files_under};
 use crate::voices;
 
-const STAGING: &str = ".omikuji-packs";
+const STAGING: &str = ".mitsuki-packs";
 const UNPACKED: &str = "unpacked";
 const INDEX: &str = "index.json";
 

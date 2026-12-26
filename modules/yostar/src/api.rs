@@ -3,9 +3,9 @@ use std::collections::HashSet;
 use kit::crypto::md5_hex;
 use kit::de;
 use kit::path::join;
-use omikuji_module::anyhow::{Context, Result, bail};
-use omikuji_module::http::Request;
-use omikuji_module::{Game, unix_time};
+use mitsuki_module::anyhow::{Context, Result, bail};
+use mitsuki_module::http::Request;
+use mitsuki_module::{Game, unix_time};
 use serde::Deserialize;
 use serde::de::DeserializeOwned;
 

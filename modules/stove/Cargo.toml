@@ -9,5 +9,5 @@ crate-type = ["cdylib"]
 
 [dependencies]
 kit.workspace = true
-omikuji-module.workspace = true
+mitsuki-module.workspace = true
 serde.workspace = true

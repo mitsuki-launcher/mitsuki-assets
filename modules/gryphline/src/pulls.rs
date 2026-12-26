@@ -4,11 +4,11 @@ use kit::de;
 use kit::path::join;
 use kit::showcase::utc_time;
 use kit::web_cache::newest_key;
-use omikuji_module::Game;
-use omikuji_module::anyhow::{Context, Result, bail};
-use omikuji_module::http::Request;
-use omikuji_module::pulls::{Banner, BannerPulls, Pull, PullsHistory, SavedPulls};
-use omikuji_module::user_folder;
+use mitsuki_module::Game;
+use mitsuki_module::anyhow::{Context, Result, bail};
+use mitsuki_module::http::Request;
+use mitsuki_module::pulls::{Banner, BannerPulls, Pull, PullsHistory, SavedPulls};
+use mitsuki_module::user_folder;
 use serde::Deserialize;
 use serde_json::Value;
 

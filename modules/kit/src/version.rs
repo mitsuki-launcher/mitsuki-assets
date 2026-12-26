@@ -1,7 +1,7 @@
 //! Ways to find the installed version of a game in its folder.
 
-use omikuji_module::anyhow::Result;
-use omikuji_module::folder;
+use mitsuki_module::anyhow::Result;
+use mitsuki_module::folder;
 
 use crate::path::join;
 

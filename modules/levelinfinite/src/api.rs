@@ -1,8 +1,8 @@
-use omikuji_module::Game;
-use omikuji_module::anyhow::{Context, Result, bail};
-use omikuji_module::folder;
-use omikuji_module::http::Request;
-use omikuji_module::plan::{File, Plan, TextFile};
+use mitsuki_module::Game;
+use mitsuki_module::anyhow::{Context, Result, bail};
+use mitsuki_module::folder;
+use mitsuki_module::http::Request;
+use mitsuki_module::plan::{File, Plan, TextFile};
 use serde::de::{DeserializeOwned, Error};
 use serde::{Deserialize, Deserializer};
 use serde_json::json;
@@ -11,7 +11,7 @@ use crate::manifest::{self, Entry};
 
 const VERSIONS: &str = "https://www.jupiterlauncher.com/api/v1/fleet.repo.game.RepoSVC/GetVersion";
 const REFERER: &str = "https://www.jupiterlauncher.com/";
-const VERSION_FILE: &str = ".omikuji-version";
+const VERSION_FILE: &str = ".mitsuki-version";
 const GAME_FILES: &str = "Game";
 pub const LAUNCHER_FOLDER: &str = "Launcher";
 

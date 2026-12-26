@@ -1,12 +1,12 @@
 use kit::path::join;
-use omikuji_module::Game;
-use omikuji_module::anyhow::{Context, Result, bail};
-use omikuji_module::folder;
-use omikuji_module::http::Request;
-use omikuji_module::plan::{File, Hash};
+use mitsuki_module::Game;
+use mitsuki_module::anyhow::{Context, Result, bail};
+use mitsuki_module::folder;
+use mitsuki_module::http::Request;
+use mitsuki_module::plan::{File, Hash};
 use serde::Deserialize;
 
-pub const VERSION_FILE: &str = ".omikuji-version";
+pub const VERSION_FILE: &str = ".mitsuki-version";
 const GZIP: &str = "gz";
 
 #[derive(Deserialize)]

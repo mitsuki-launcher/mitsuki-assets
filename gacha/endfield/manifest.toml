@@ -15,7 +15,7 @@ required = true
 
 [options.stepministrator.companion]
 name = "stepministrator"
-repo = "https://github.com/omikuji-launcher/omikuji-companions"
+repo = "https://github.com/mitsuki-launcher/mitsuki-companions"
 exe = "stepministrator.exe"
 when = "wrap"
 args = [

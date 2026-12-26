@@ -12,12 +12,12 @@ use std::iter;
 
 use kit::path::join;
 use kit::version::{dotversion, first, globalgamemanagers, unity_file};
-use omikuji_module::anyhow::{Context, Result};
-use omikuji_module::packs::{PackFiles, PackSet};
-use omikuji_module::plan::{Job, Plan};
-use omikuji_module::pulls::{PullsHistory, SavedPulls};
-use omikuji_module::showcase::{Background, News};
-use omikuji_module::{Abilities, Game, GameModule, InstallSize, Update, export, normalize_version};
+use mitsuki_module::anyhow::{Context, Result};
+use mitsuki_module::packs::{PackFiles, PackSet};
+use mitsuki_module::plan::{Job, Plan};
+use mitsuki_module::pulls::{PullsHistory, SavedPulls};
+use mitsuki_module::showcase::{Background, News};
+use mitsuki_module::{Abilities, Game, GameModule, InstallSize, Update, export, normalize_version};
 
 use api::{Region, Stats};
 use voices::Voices;

@@ -1,7 +1,7 @@
 use kit::showcase::{date_of, filled, short_date};
-use omikuji_module::Game;
-use omikuji_module::anyhow::Result;
-use omikuji_module::showcase::{Background, Banner, News, NewsTab, Post};
+use mitsuki_module::Game;
+use mitsuki_module::anyhow::Result;
+use mitsuki_module::showcase::{Background, Banner, News, NewsTab, Post};
 
 use crate::api::{Api, BannerItem, Notice, NoticeGroup, SiteGroup, SiteRow};
 

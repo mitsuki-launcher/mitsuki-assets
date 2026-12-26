@@ -4,16 +4,16 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PORT="${PORT:-8377}"
 OUT="$ROOT/modules/target/assets"
-OMIKUJI=""
+MITSUKI=""
 COMPANIONS=""
 
 for repo in "$@"; do
-    if [[ -d "$repo/crates/omikuji-module" ]]; then
-        OMIKUJI="$repo"
+    if [[ -d "$repo/crates/mitsuki-module" ]]; then
+        MITSUKI="$repo"
     elif [[ -d "$repo/companions/Rust" ]]; then
         COMPANIONS="$repo"
     else
-        echo "$repo is neither the omikuji repo nor the companions one" >&2
+        echo "$repo is neither the mitsuki repo nor the companions one" >&2
         exit 1
     fi
 done
@@ -24,17 +24,17 @@ build_modules() {
 
 build_with_local_contract() {
     local contract lock saved_lock
-    contract="$(realpath -e "$OMIKUJI/crates/omikuji-module")"
+    contract="$(realpath -e "$MITSUKI/crates/mitsuki-module")"
     lock="$ROOT/modules/Cargo.lock"
     saved_lock="$(mktemp)"
     cp "$lock" "$saved_lock"
     trap "mv '$saved_lock' '$lock'" EXIT
-    build_modules --config "patch.'https://github.com/omikuji-launcher/omikuji'.omikuji-module.path='$contract'"
+    build_modules --config "patch.'https://github.com/mitsuki-launcher/mitsuki'.mitsuki-module.path='$contract'"
     mv "$saved_lock" "$lock"
     trap - EXIT
 }
 
-if [[ -n "$OMIKUJI" ]]; then
+if [[ -n "$MITSUKI" ]]; then
     build_with_local_contract
 else
     build_modules
@@ -46,9 +46,9 @@ cp -r "$ROOT/gacha" "$ROOT/runtime" "$OUT/"
 cp "$ROOT"/modules/target/wasm32-unknown-unknown/release/*.wasm "$OUT/modules/"
 
 LOCAL="fetch_url = \"http://127.0.0.1:$PORT\""
-SETTINGS="${OMIKUJI_ROOT:-${XDG_CONFIG_HOME:-$HOME/.config}/omikuji}/settings.toml"
-if [[ -z "${OMIKUJI_ROOT:-}" && ! -f "$SETTINGS" ]]; then
-    SETTINGS="${XDG_DATA_HOME:-$HOME/.local/share}/omikuji/settings.toml"
+SETTINGS="${MITSUKI_ROOT:-${XDG_CONFIG_HOME:-$HOME/.config}/mitsuki}/settings.toml"
+if [[ -z "${MITSUKI_ROOT:-}" && ! -f "$SETTINGS" ]]; then
+    SETTINGS="${XDG_DATA_HOME:-$HOME/.local/share}/mitsuki/settings.toml"
 fi
 
 in_assets() {
@@ -69,7 +69,7 @@ use_local() {
 }
 
 tools_dir() {
-    python3 - "$SETTINGS" "${XDG_DATA_HOME:-$HOME/.local/share}/omikuji/components" <<'PY'
+    python3 - "$SETTINGS" "${XDG_DATA_HOME:-$HOME/.local/share}/mitsuki/components" <<'PY'
 import os, sys, tomllib
 
 settings, components = sys.argv[1:]
@@ -101,7 +101,7 @@ install_companions() {
 restore() {
     edit_assets 'inside && $0 == "#" original { next } inside && $0 == local { print original; next }'
     echo
-    echo "restored $SETTINGS, restart omikuji"
+    echo "restored $SETTINGS, restart mitsuki"
 }
 
 clean_up() {
@@ -133,9 +133,9 @@ fi
 echo
 if [[ -n "$ORIGINAL" ]]; then
     use_local
-    echo "$SETTINGS uses the local assets until this stops, restart omikuji"
+    echo "$SETTINGS uses the local assets until this stops, restart mitsuki"
 else
-    echo "set this in settings.toml and restart omikuji:"
+    echo "set this in settings.toml and restart mitsuki:"
     echo
     echo "[assets]"
     echo "$LOCAL"

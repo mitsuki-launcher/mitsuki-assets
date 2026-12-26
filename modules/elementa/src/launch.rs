@@ -1,8 +1,8 @@
 use kit::hex;
 use kit::path::windows;
-use omikuji_module::anyhow::{Result, bail};
-use omikuji_module::packs::Effect;
-use omikuji_module::{Game, unix_time};
+use mitsuki_module::anyhow::{Result, bail};
+use mitsuki_module::packs::Effect;
+use mitsuki_module::{Game, unix_time};
 use serde::Deserialize;
 use serde_json::json;
 use sha2::{Digest, Sha256};

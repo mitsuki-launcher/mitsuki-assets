@@ -2,12 +2,12 @@ mod api;
 mod showcase;
 
 use kit::plan::size_mismatch_bytes;
-use omikuji_module::anyhow::Result;
-use omikuji_module::folder;
-use omikuji_module::packs::Effect;
-use omikuji_module::plan::{Job, Plan, TextFile};
-use omikuji_module::showcase::{Background, News};
-use omikuji_module::{Abilities, Game, GameModule, InstallSize, Update, export};
+use mitsuki_module::anyhow::Result;
+use mitsuki_module::folder;
+use mitsuki_module::packs::Effect;
+use mitsuki_module::plan::{Job, Plan, TextFile};
+use mitsuki_module::showcase::{Background, News};
+use mitsuki_module::{Abilities, Game, GameModule, InstallSize, Update, export};
 use serde::{Deserialize, Serialize};
 
 use api::Api;

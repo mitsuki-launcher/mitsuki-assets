@@ -3,7 +3,7 @@
 
 use std::collections::BTreeMap;
 
-use omikuji_module::anyhow::{Context, Result, bail};
+use mitsuki_module::anyhow::{Context, Result, bail};
 
 pub type Table = BTreeMap<String, String>;
 

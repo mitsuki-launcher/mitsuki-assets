@@ -3,10 +3,10 @@ use std::collections::BTreeMap;
 use kit::de;
 use kit::path::join;
 use kit::web_cache::newest_key;
-use omikuji_module::anyhow::{Context, Result, bail};
-use omikuji_module::http::Request;
-use omikuji_module::pulls::{Banner, BannerPulls, Pull, PullsHistory, SavedPulls};
-use omikuji_module::{Game, folder};
+use mitsuki_module::anyhow::{Context, Result, bail};
+use mitsuki_module::http::Request;
+use mitsuki_module::pulls::{Banner, BannerPulls, Pull, PullsHistory, SavedPulls};
+use mitsuki_module::{Game, folder};
 use serde::Deserialize;
 
 const BROWSERS: &str = "webCaches";

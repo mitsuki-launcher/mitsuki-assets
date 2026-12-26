@@ -9,6 +9,6 @@ crate-type = ["cdylib"]
 
 [dependencies]
 kit = { workspace = true, features = ["crypto"] }
-omikuji-module.workspace = true
+mitsuki-module.workspace = true
 serde.workspace = true
 serde_json.workspace = true

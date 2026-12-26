@@ -1,9 +1,9 @@
 use kit::plan::remote_file;
 use kit::zip::{Part, RemoteZip};
-use omikuji_module::anyhow::Result;
-use omikuji_module::folder;
-use omikuji_module::plan::{Archive, Hash, Job, Plan, TextFile};
-use omikuji_module::{Game, Update};
+use mitsuki_module::anyhow::Result;
+use mitsuki_module::folder;
+use mitsuki_module::plan::{Archive, Hash, Job, Plan, TextFile};
+use mitsuki_module::{Game, Update};
 
 use crate::api::{Channel, ChannelSdk, Config, Region, SdkPackage};
 

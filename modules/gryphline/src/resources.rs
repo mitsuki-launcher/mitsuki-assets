@@ -1,9 +1,9 @@
 use kit::path::join;
-use omikuji_module::Game;
-use omikuji_module::anyhow::{Result, bail};
-use omikuji_module::folder;
-use omikuji_module::guest::log;
-use omikuji_module::plan::{Hash, Original, PatchSet, PatchedFile, Plan, Source};
+use mitsuki_module::Game;
+use mitsuki_module::anyhow::{Result, bail};
+use mitsuki_module::folder;
+use mitsuki_module::guest::log;
+use mitsuki_module::plan::{Hash, Original, PatchSet, PatchedFile, Plan, Source};
 
 use crate::api::{self, Api, Latest, PatchEntry};
 

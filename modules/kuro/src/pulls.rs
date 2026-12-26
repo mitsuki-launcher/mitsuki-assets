@@ -1,10 +1,10 @@
 use std::collections::{BTreeMap, HashMap};
 
-use omikuji_module::Game;
-use omikuji_module::anyhow::{Context, Result, bail};
-use omikuji_module::folder;
-use omikuji_module::http::Request;
-use omikuji_module::pulls::{Banner, BannerPulls, Pull, PullsHistory};
+use mitsuki_module::Game;
+use mitsuki_module::anyhow::{Context, Result, bail};
+use mitsuki_module::folder;
+use mitsuki_module::http::Request;
+use mitsuki_module::pulls::{Banner, BannerPulls, Pull, PullsHistory};
 use serde::{Deserialize, Serialize};
 
 const LOGS: &str = "Client/Saved/Logs";

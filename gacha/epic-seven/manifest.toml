@@ -33,7 +33,7 @@ required = true
 
 [options.stovepipe.companion]
 name = "stovepipe"
-repo = "https://github.com/omikuji-launcher/omikuji-companions"
+repo = "https://github.com/mitsuki-launcher/mitsuki-companions"
 exe = "stovepipe.exe"
 when = "wrap"
 args = ["${game_args}"]
@@ -49,7 +49,7 @@ color = "secondary"
 
 [actions.sign_in.companion]
 name = "stovepipe"
-repo = "https://github.com/omikuji-launcher/omikuji-companions"
+repo = "https://github.com/mitsuki-launcher/mitsuki-companions"
 exe = "stovepipe.exe"
 args = ["--sign-in", "${game_args}"]
 
@@ -59,7 +59,7 @@ color = "error"
 
 [actions.sign_out.companion]
 name = "stovepipe"
-repo = "https://github.com/omikuji-launcher/omikuji-companions"
+repo = "https://github.com/mitsuki-launcher/mitsuki-companions"
 exe = "stovepipe.exe"
 args = ["--sign-out"]
 

@@ -8,11 +8,11 @@ use kit::path::url_encode;
 use kit::plan::remote_file;
 use kit::version::{dotversion, first, globalgamemanagers};
 use kit::zip::{Part, RemoteZip};
-use omikuji_module::anyhow::{Result, bail};
-use omikuji_module::plan::{Archive, File, Hash, Job, Plan, Source};
-use omikuji_module::pulls::{PullsHistory, SavedPulls};
-use omikuji_module::showcase::{Background, News};
-use omikuji_module::{Abilities, Game, GameModule, InstallSize, Update, export};
+use mitsuki_module::anyhow::{Result, bail};
+use mitsuki_module::plan::{Archive, File, Hash, Job, Plan, Source};
+use mitsuki_module::pulls::{PullsHistory, SavedPulls};
+use mitsuki_module::showcase::{Background, News};
+use mitsuki_module::{Abilities, Game, GameModule, InstallSize, Update, export};
 
 use api::{Api, PackFile};
 

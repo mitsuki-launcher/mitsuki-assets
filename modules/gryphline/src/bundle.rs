@@ -1,11 +1,11 @@
 use kit::path::join;
-use omikuji_module::anyhow::{Context, Result};
-use omikuji_module::folder;
-use omikuji_module::plan::{Hash, Move, Original, PatchSet, PatchedFile, Plan, Source};
+use mitsuki_module::anyhow::{Context, Result};
+use mitsuki_module::folder;
+use mitsuki_module::plan::{Hash, Move, Original, PatchSet, PatchedFile, Plan, Source};
 
 use crate::api::{PatchEntry, PatchManifest};
 
-pub const STAGING: &str = ".omikuji-patch";
+pub const STAGING: &str = ".mitsuki-patch";
 const MANIFEST: &str = "patch.json";
 const DELETE_LIST: &str = "delete_files.txt";
 const VFS: &str = "vfs_files";

@@ -1,6 +1,6 @@
-# omikuji-assets
+# mitsuki-assets
 
-What [Omikuji](https://github.com/omikuji-launcher/omikuji) downloads at runtime: the gacha games it can install and the code that knows how to install them and other runtime tools.
+What [Mitsuki](https://github.com/mitsuki-launcher/mitsuki) downloads at runtime: the gacha games it can install and the code that knows how to install them and other runtime tools.
 
 | folder | what's inside |
 |---|---|
@@ -12,7 +12,7 @@ What [Omikuji](https://github.com/omikuji-launcher/omikuji) downloads at runtime
 
 ## The dist branch
 
-Every push to `main` builds the modules and force-pushes them to the `dist` branch together with `gacha/` and `runtime/`. Omikuji reads everything from `dist` except the EGL dummy which has its own url pointing at `main`.
+Every push to `main` builds the modules and force-pushes them to the `dist` branch together with `gacha/` and `runtime/`. Mitsuki reads everything from `dist` except the EGL dummy which has its own url pointing at `main`.
 
 Icons update by themselves: three times a week `scripts/update-icons.sh` checks the App Store and biligame for every icon listed in `scripts/icons.json`. To keep an icon picked by hand remove it from that list.
 
@@ -20,7 +20,7 @@ To use a fork and/or test, change `fetch_url` under `[assets]` in `settings.toml
 
 ```toml
 [assets]
-fetch_url = "https://raw.githubusercontent.com/<you>/omikuji-assets/dist"
+fetch_url = "https://raw.githubusercontent.com/<you>/mitsuki-assets/dist"
 ```
 
 ## Credits

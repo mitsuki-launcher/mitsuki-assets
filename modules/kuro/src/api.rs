@@ -1,9 +1,9 @@
 use indexmap::IndexMap;
 use kit::de;
 use kit::path::join;
-use omikuji_module::anyhow::{Context, Result, bail};
-use omikuji_module::http::Request;
-use omikuji_module::{Game, normalize_version};
+use mitsuki_module::anyhow::{Context, Result, bail};
+use mitsuki_module::http::Request;
+use mitsuki_module::{Game, normalize_version};
 use serde::Deserialize;
 use serde::de::DeserializeOwned;
 use serde_json::Value;

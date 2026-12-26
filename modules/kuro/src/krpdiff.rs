@@ -1,8 +1,8 @@
 use std::io::{BufReader, BufWriter, Read, Seek, SeekFrom, Write};
 use std::slice;
 
-use omikuji_module::anyhow::{Context, Result, bail};
-use omikuji_module::files::{Files, Input, Output};
+use mitsuki_module::anyhow::{Context, Result, bail};
+use mitsuki_module::files::{Files, Input, Output};
 
 const CHUNK: usize = 256 * 1024;
 const BUFFER: usize = 256 * 1024;

@@ -1,8 +1,8 @@
 use std::iter;
 
-use omikuji_module::anyhow::{Context, Result};
-use omikuji_module::plan::{Chunk, File, Hash, Job, Original, PatchSet, PatchedFile, Plan};
-use omikuji_module::{Game, normalize_version};
+use mitsuki_module::anyhow::{Context, Result};
+use mitsuki_module::plan::{Chunk, File, Hash, Job, Original, PatchSet, PatchedFile, Plan};
+use mitsuki_module::{Game, normalize_version};
 
 use crate::api::{self, BuildPart, Package, PatchPart, Region};
 use crate::blacklist::Blacklist;

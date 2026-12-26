@@ -8,7 +8,7 @@ use base64::engine::general_purpose::STANDARD;
 use cbc::cipher::block_padding::Pkcs7;
 use cbc::cipher::{BlockDecryptMut, BlockEncryptMut, KeyIvInit};
 use md5::{Digest, Md5};
-use omikuji_module::anyhow::{Context, Result, anyhow};
+use mitsuki_module::anyhow::{Context, Result, anyhow};
 
 use crate::hex;
 

@@ -2,9 +2,9 @@ use std::io::{Read, Write};
 
 use miniz_oxide::inflate::stream::{self, InflateState};
 use miniz_oxide::{DataFormat, MZError, MZFlush, MZStatus};
-use omikuji_module::anyhow::{Context, Result, anyhow, bail};
-use omikuji_module::http::Request;
-use omikuji_module::plan::{Chunk, Hash, Range};
+use mitsuki_module::anyhow::{Context, Result, anyhow, bail};
+use mitsuki_module::http::Request;
+use mitsuki_module::plan::{Chunk, Hash, Range};
 
 const END: u32 = 0x0605_4b50;
 const LOCAL: u32 = 0x0403_4b50;

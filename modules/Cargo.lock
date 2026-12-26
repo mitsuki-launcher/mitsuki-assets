@@ -218,7 +218,7 @@ dependencies = [
  "base64",
  "hmac",
  "kit",
- "omikuji-module",
+ "mitsuki-module",
  "p256",
  "serde",
  "serde_json",
@@ -303,7 +303,7 @@ name = "gryphline"
 version = "0.1.0"
 dependencies = [
  "kit",
- "omikuji-module",
+ "mitsuki-module",
  "serde",
  "serde_json",
 ]
@@ -337,7 +337,7 @@ name = "hoyo"
 version = "0.1.0"
 dependencies = [
  "kit",
- "omikuji-module",
+ "mitsuki-module",
  "prost",
  "ruzstd",
  "serde",
@@ -390,7 +390,7 @@ dependencies = [
  "cbc",
  "md-5",
  "miniz_oxide",
- "omikuji-module",
+ "mitsuki-module",
  "serde",
  "serde_json",
  "time",
@@ -402,7 +402,7 @@ version = "0.1.0"
 dependencies = [
  "indexmap",
  "kit",
- "omikuji-module",
+ "mitsuki-module",
  "serde",
  "serde_json",
 ]
@@ -416,7 +416,7 @@ dependencies = [
  "kit",
  "lz4_flex",
  "lzma-rs",
- "omikuji-module",
+ "mitsuki-module",
  "prost",
  "ruzstd",
  "serde",
@@ -450,7 +450,7 @@ name = "manjuu"
 version = "0.1.0"
 dependencies = [
  "kit",
- "omikuji-module",
+ "mitsuki-module",
  "serde",
  "serde_json",
 ]
@@ -487,9 +487,9 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "521739c6d2bac4aa25192232afe6841231376b2b26d4d9fae5ecf8ca5772e441"
 
 [[package]]
-name = "omikuji-module"
+name = "mitsuki-module"
 version = "0.1.0"
-source = "git+https://github.com/omikuji-launcher/omikuji?rev=6fb3da9d61d511abfefa604c7952175fae367728#6fb3da9d61d511abfefa604c7952175fae367728"
+source = "git+https://github.com/mitsuki-launcher/mitsuki?rev=6fb3da9d61d511abfefa604c7952175fae367728#6fb3da9d61d511abfefa604c7952175fae367728"
 dependencies = [
  "anyhow",
  "indexmap",
@@ -670,7 +670,7 @@ name = "stove"
 version = "0.1.0"
 dependencies = [
  "kit",
- "omikuji-module",
+ "mitsuki-module",
  "serde",
 ]
 
@@ -685,7 +685,7 @@ name = "sunborn"
 version = "0.1.0"
 dependencies = [
  "kit",
- "omikuji-module",
+ "mitsuki-module",
  "serde",
  "serde_json",
 ]
@@ -769,7 +769,7 @@ name = "yostar"
 version = "0.1.0"
 dependencies = [
  "kit",
- "omikuji-module",
+ "mitsuki-module",
  "serde",
 ]
 

@@ -1,7 +1,7 @@
 use kit::showcase::{date_of, filled, languages};
-use omikuji_module::anyhow::Result;
-use omikuji_module::showcase::{Background, Banner, News, NewsTab, Post};
-use omikuji_module::{Game, unix_time_ms};
+use mitsuki_module::anyhow::Result;
+use mitsuki_module::showcase::{Background, Banner, News, NewsTab, Post};
+use mitsuki_module::{Game, unix_time_ms};
 
 use crate::api::{Api, Article, Slot};
 

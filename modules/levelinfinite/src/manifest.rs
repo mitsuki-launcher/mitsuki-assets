@@ -6,8 +6,8 @@ use cbc::cipher::block_padding::Pkcs7;
 use cbc::cipher::{BlockDecryptMut, KeyIvInit};
 use kit::hex;
 use kit::path::join;
-use omikuji_module::anyhow::{Context, Result, anyhow, bail};
-use omikuji_module::plan::{Chunk, File, Hash, Plan, Range, Source, Unpack};
+use mitsuki_module::anyhow::{Context, Result, anyhow, bail};
+use mitsuki_module::plan::{Chunk, File, Hash, Plan, Range, Source, Unpack};
 use prost::Message;
 use ruzstd::decoding::StreamingDecoder;
 

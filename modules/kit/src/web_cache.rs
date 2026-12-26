@@ -1,6 +1,6 @@
 //! Finds requests in the cache folder of a game's built-in browser (Chromium's block file format).
 
-use omikuji_module::anyhow::Result;
+use mitsuki_module::anyhow::Result;
 
 const HEADER_SIZE: usize = 8192;
 

@@ -1,7 +1,7 @@
 use std::collections::BTreeSet;
 
-use omikuji_module::anyhow::Result;
-use omikuji_module::folder;
+use mitsuki_module::anyhow::Result;
+use mitsuki_module::folder;
 use serde::Deserialize;
 
 #[derive(Deserialize)]

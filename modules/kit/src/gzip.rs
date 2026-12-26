@@ -1,6 +1,6 @@
 use std::io::{self, Read, Write};
 
-use omikuji_module::anyhow::{Result, bail};
+use mitsuki_module::anyhow::{Result, bail};
 
 use crate::zip::inflate;
 

@@ -9,14 +9,14 @@ use std::collections::BTreeMap;
 use std::iter;
 
 use kit::version::{dotversion, first, globalgamemanagers};
-use omikuji_module::anyhow::{Context, Result};
-use omikuji_module::files::Files;
-use omikuji_module::folder;
-use omikuji_module::packs::{PackFiles, PackSet};
-use omikuji_module::plan::{Job, Plan};
-use omikuji_module::pulls::{PullsHistory, SavedPulls};
-use omikuji_module::showcase::{Background, News};
-use omikuji_module::{Abilities, Game, GameModule, InstallSize, Update, export};
+use mitsuki_module::anyhow::{Context, Result};
+use mitsuki_module::files::Files;
+use mitsuki_module::folder;
+use mitsuki_module::packs::{PackFiles, PackSet};
+use mitsuki_module::plan::{Job, Plan};
+use mitsuki_module::pulls::{PullsHistory, SavedPulls};
+use mitsuki_module::showcase::{Background, News};
+use mitsuki_module::{Abilities, Game, GameModule, InstallSize, Update, export};
 
 use api::{Config, Index, Pack};
 use krpdiff::Krpdiff;

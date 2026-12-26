@@ -1,7 +1,7 @@
 use kit::path::join;
-use omikuji_module::anyhow::Result;
-use omikuji_module::folder;
-use omikuji_module::packs::{Effect, Pack, PackFiles, PackKind, PackSet};
+use mitsuki_module::anyhow::Result;
+use mitsuki_module::folder;
+use mitsuki_module::packs::{Effect, Pack, PackFiles, PackKind, PackSet};
 use serde::Deserialize;
 
 use crate::api::Config;

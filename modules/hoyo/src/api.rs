@@ -2,10 +2,10 @@ use std::collections::BTreeMap;
 use std::io::Read;
 
 use kit::de;
-use omikuji_module::Game;
-use omikuji_module::anyhow::{Context, Result, bail};
-use omikuji_module::http::Request;
-use omikuji_module::plan::{Source, Unpack};
+use mitsuki_module::Game;
+use mitsuki_module::anyhow::{Context, Result, bail};
+use mitsuki_module::http::Request;
+use mitsuki_module::plan::{Source, Unpack};
 use prost::Message;
 use ruzstd::decoding::StreamingDecoder;
 use serde::Deserialize;
