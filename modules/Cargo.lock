@@ -481,21 +481,21 @@ dependencies = [
 ]
 
 [[package]]
-name = "num-conv"
-version = "0.2.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "521739c6d2bac4aa25192232afe6841231376b2b26d4d9fae5ecf8ca5772e441"
-
-[[package]]
 name = "mitsuki-module"
 version = "0.1.0"
-source = "git+https://github.com/mitsuki-launcher/mitsuki?rev=6fb3da9d61d511abfefa604c7952175fae367728#6fb3da9d61d511abfefa604c7952175fae367728"
+source = "git+https://github.com/mitsuki-launcher/mitsuki?rev=f80b8aadf773a337d00521884561033776831a41#f80b8aadf773a337d00521884561033776831a41"
 dependencies = [
  "anyhow",
  "indexmap",
  "serde",
  "serde_json",
 ]
+
+[[package]]
+name = "num-conv"
+version = "0.2.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "521739c6d2bac4aa25192232afe6841231376b2b26d4d9fae5ecf8ca5772e441"
 
 [[package]]
 name = "opaque-debug"
