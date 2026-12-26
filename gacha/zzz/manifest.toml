@@ -15,6 +15,13 @@ voice_locales = [
     { id = "ko-kr", label = "Korean", short = "KR", folder_name = "Kr" },
     { id = "zh-cn", label = "Chinese", short = "CN", folder_name = "Cn" },
 ]
+pulls_rarities = { 4 = { label = "S", color = "#f5c451" }, 3 = { label = "A", color = "#b48cff" }, 2 = { label = "B" } }
+pulls_banners = [
+    { id = "2001", name = "Exclusive", hard_pity = 90, endpoint = "getGachaLogV3", real_type = "2" },
+    { id = "3001", name = "W-Engine", hard_pity = 80, endpoint = "getGachaLogV3", real_type = "3" },
+    { id = "5001", name = "Bangboo", hard_pity = 80, endpoint = "getGachaLogV3", real_type = "5" },
+    { id = "1001", name = "Standard", hard_pity = 90, endpoint = "getGachaLogV3", real_type = "1" },
+]
 
 [options.dx12]
 label = "DirectX 12"
@@ -30,6 +37,7 @@ env = { WINE_ENABLE_TIMEOUT_FIX = "1", UMU_USE_STEAM = "1" }
 [editions.global]
 label = "Global"
 config.biz_id = "U5hbdsT9W7"
+config.pulls_history_url = "https://public-operation-common-sg.hoyoverse.com/common/gacha_record/api"
 
 [editions.china]
 label = "China"

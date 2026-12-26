@@ -115,8 +115,7 @@ impl GameModule for Hoyo {
         Abilities {
             import: true,
             repair: true,
-            pulls_history: pulls::supported(game),
-            rarity_colors: pulls::rarity_colors(),
+            ..pulls::abilities(game)
         }
     }
 

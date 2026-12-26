@@ -6,7 +6,7 @@ use kit::web_cache::newest_key;
 use mitsuki_module::anyhow::{Context, Result, bail};
 use mitsuki_module::http::Request;
 use mitsuki_module::pulls::{Banner, BannerPulls, Pull, PullsHistory, SavedPulls};
-use mitsuki_module::{Game, folder};
+use mitsuki_module::{Abilities, Game, folder};
 use serde::Deserialize;
 
 const BROWSERS: &str = "webCaches";
@@ -23,13 +23,18 @@ const LINK_PARAMS: [&str; 6] = [
 
 const WAIT_MS: u64 = 300;
 const PAGE_SIZE: u32 = 20;
-const TOP_RARITY: u8 = 5;
-const RARITY_COLORS: [(u8, &str); 2] = [(5, "#f5c451"), (4, "#b48cff")];
 
 #[derive(Deserialize)]
 struct Config {
     pulls_history_url: String,
     pulls_banners: Vec<BannerConfig>,
+    pulls_rarities: BTreeMap<u8, RarityConfig>,
+}
+
+#[derive(Deserialize)]
+struct RarityConfig {
+    color: Option<String>,
+    label: Option<String>,
 }
 
 #[derive(Deserialize)]
@@ -39,6 +44,7 @@ struct BannerConfig {
     hard_pity: u32,
     #[serde(default = "default_endpoint")]
     endpoint: String,
+    real_type: Option<String>,
 }
 
 fn default_endpoint() -> String {
@@ -70,14 +76,23 @@ struct Record {
     time: String,
 }
 
-pub fn rarity_colors() -> BTreeMap<u8, String> {
-    RARITY_COLORS
-        .map(|(rarity, color)| (rarity, color.to_string()))
-        .into()
-}
-
-pub fn supported(game: &Game) -> bool {
-    game.config::<Config>().is_ok()
+pub fn abilities(game: &Game) -> Abilities {
+    let Ok(config) = game.config::<Config>() else {
+        return Abilities::default();
+    };
+    let mut abilities = Abilities {
+        pulls_history: true,
+        ..Abilities::default()
+    };
+    for (rarity, RarityConfig { color, label }) in config.pulls_rarities {
+        abilities
+            .rarity_colors
+            .extend(color.map(|color| (rarity, color)));
+        abilities
+            .rarity_labels
+            .extend(label.map(|label| (rarity, label)));
+    }
+    abilities
 }
 
 pub fn history(game: &Game, saved: &SavedPulls) -> Result<Option<PullsHistory>> {
@@ -85,14 +100,19 @@ pub fn history(game: &Game, saved: &SavedPulls) -> Result<Option<PullsHistory>> 
     let Some(link) = newest_link(game)? else {
         return Ok(None);
     };
+    let top_rarity = config.pulls_rarities.into_keys().next_back();
+    let top_rarity = top_rarity.context("the manifest lists no rarities")?;
     let mut account = None;
     let mut banners = Vec::new();
     for banner in config.pulls_banners {
-        let first_page = format!(
+        let mut first_page = format!(
             "{}?{link}&gacha_type={}&size={PAGE_SIZE}",
             join(&[&config.pulls_history_url, &banner.endpoint]),
             banner.id
         );
+        if let Some(real_type) = &banner.real_type {
+            first_page.push_str(&format!("&real_gacha_type={real_type}"));
+        }
         let records = records(&first_page, |record| {
             saved.covers(&record.uid, &banner.id, &record.pull())
         })?;
@@ -104,7 +124,7 @@ pub fn history(game: &Game, saved: &SavedPulls) -> Result<Option<PullsHistory>> 
             banner: Banner {
                 id: banner.id,
                 name: banner.name,
-                top_rarity: TOP_RARITY,
+                top_rarity,
                 hard_pity: banner.hard_pity,
                 pulls_per_pity: 1,
             },

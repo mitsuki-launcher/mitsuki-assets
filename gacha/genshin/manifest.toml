@@ -15,6 +15,7 @@ voice_locales = [
     { id = "ko-kr", label = "Korean", short = "KR", folder_name = "Korean" },
     { id = "zh-cn", label = "Chinese", short = "CN", folder_name = "Chinese" },
 ]
+pulls_rarities = { 5 = { color = "#f5c451" }, 4 = { color = "#b48cff" } }
 pulls_banners = [
     { id = "301", name = "Character Event", hard_pity = 90 },
     { id = "302", name = "Weapon Event", hard_pity = 80 },

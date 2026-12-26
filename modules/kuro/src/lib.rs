@@ -92,6 +92,7 @@ impl GameModule for Kuro {
             repair: true,
             pulls_history: pulls::supported(game),
             rarity_colors: pulls::rarity_colors(),
+            ..Abilities::default()
         }
     }
 
