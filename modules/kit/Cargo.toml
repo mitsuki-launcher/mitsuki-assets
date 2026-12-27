@@ -6,11 +6,13 @@ edition = "2024"
 
 [features]
 crypto = ["dep:aes", "dep:base64", "dep:cbc", "dep:md-5"]
+seven_zip = ["dep:lzma-rust2"]
 
 [dependencies]
 aes = { workspace = true, optional = true }
 base64 = { workspace = true, optional = true }
 cbc = { workspace = true, optional = true }
+lzma-rust2 = { version = "0.27", default-features = false, features = ["std"], optional = true }
 md-5 = { workspace = true, optional = true }
 miniz_oxide.workspace = true
 mitsuki-module.workspace = true

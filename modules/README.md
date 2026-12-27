@@ -4,6 +4,7 @@ A module holds the logic of one publisher: its api, its file formats and how its
 
 | module | games |
 |---|---|
+| `bluepoch` | Reverse: 1999 |
 | `elementa` | Silver Palace |
 | `gryphline` | Arknights: Endfield, Arknights (China, Bilibili) |
 | `hoyo` | Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd, Petit Planet |

@@ -1,0 +1,42 @@
+schema_version = 3
+id = "reverse-1999"
+display_name = "Reverse: 1999"
+
+publisher = "Bluepoch"
+module = "bluepoch"
+exe = "reverse1999.exe"
+data_folder = "reverse1999_Data"
+
+[config]
+update_url = "https://hotupdate-hw.sl916.com/diff-update"
+activity_url = "https://launcher-hw.sl916.com/activity"
+background = "https://re1999.bluepoch.com/en/home/img/01.jpg"
+
+[editions.global]
+label = "Global"
+
+[editions.global.config]
+game_id = "60001"
+channel_id = 200
+sub_channel_id = "6001"
+product = "Reverse 1999"
+site = "https://re1999.bluepoch.com/en/home"
+
+[editions.japan]
+label = "Japan"
+
+[editions.japan.config]
+game_id = "70001"
+channel_id = 300
+sub_channel_id = "6002"
+product = "リバース：1999"
+site = "https://re1999.bluepoch.com/jp/home"
+
+[editions.korea]
+label = "Korea"
+
+[editions.korea.config]
+game_id = "90001"
+channel_id = 202
+sub_channel_id = "6004"
+product = "리버스 1999"

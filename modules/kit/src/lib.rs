@@ -10,7 +10,11 @@ pub mod gzip;
 pub mod hex;
 pub mod path;
 pub mod plan;
+pub mod range;
+#[cfg(feature = "seven_zip")]
+pub mod seven_zip;
 pub mod showcase;
+pub mod unity;
 pub mod version;
 pub mod web_cache;
 pub mod zip;

@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["elementa", "gryphline", "hoyo", "kit", "kuro", "levelinfinite", "manjuu", "stove", "sunborn", "yostar"]
+members = ["bluepoch", "elementa", "gryphline", "hoyo", "kit", "kuro", "levelinfinite", "manjuu", "stove", "sunborn", "yostar"]
 
 [workspace.dependencies]
 aes = "0.8"

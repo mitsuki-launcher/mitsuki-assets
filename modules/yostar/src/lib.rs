@@ -1,11 +1,11 @@
 mod api;
 mod showcase;
 
-use kit::path::{join, url_encode};
+use kit::path::url_encode;
 use kit::plan::size_mismatch_bytes;
+use kit::unity::product;
 use kit::version::dotversion;
 use mitsuki_module::anyhow::{Result, bail};
-use mitsuki_module::folder;
 use mitsuki_module::packs::Effect;
 use mitsuki_module::plan::{File, Hash, Job, Plan, Source};
 use mitsuki_module::showcase::{Background, News};
@@ -68,7 +68,7 @@ impl GameModule for Yostar {
 
     fn owns_install(game: &Game) -> Result<bool> {
         let api = Api::of(game)?;
-        Ok(disk_product(game)?.is_some_and(|found| found == api.product()))
+        Ok(product(&game.data_folder)?.is_some_and(|found| found == api.product()))
     }
 
     fn abilities(_game: &Game) -> Abilities {
@@ -93,18 +93,6 @@ impl GameModule for Yostar {
     fn news(game: &Game, language: &str) -> Result<News> {
         showcase::news(game, language)
     }
-}
-
-fn disk_product(game: &Game) -> Result<Option<String>> {
-    let Some(raw) = folder::read(&join(&[&game.data_folder, "app.info"]))? else {
-        return Ok(None);
-    };
-    Ok(String::from_utf8_lossy(&raw)
-        .lines()
-        .nth(1)
-        .map(str::trim)
-        .filter(|tag| !tag.is_empty())
-        .map(str::to_string))
 }
 
 fn planned_files(index: &Index) -> Vec<File> {

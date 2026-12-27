@@ -80,6 +80,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "bluepoch"
+version = "0.1.0"
+dependencies = [
+ "kit",
+ "mitsuki-module",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "byteorder"
 version = "1.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -388,6 +398,7 @@ dependencies = [
  "aes",
  "base64",
  "cbc",
+ "lzma-rust2",
  "md-5",
  "miniz_oxide",
  "mitsuki-module",
@@ -444,6 +455,12 @@ dependencies = [
  "byteorder",
  "crc",
 ]
+
+[[package]]
+name = "lzma-rust2"
+version = "0.27.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "20067898f0c218545f6e00c366a15d9e266ef4214de13dd68923f4d57a62ce9f"
 
 [[package]]
 name = "manjuu"

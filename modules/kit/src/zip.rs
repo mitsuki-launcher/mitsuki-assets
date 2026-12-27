@@ -6,6 +6,8 @@ use mitsuki_module::anyhow::{Context, Result, anyhow, bail};
 use mitsuki_module::http::Request;
 use mitsuki_module::plan::{Chunk, Hash, Range};
 
+use crate::range::read_range;
+
 const END: u32 = 0x0605_4b50;
 const LOCAL: u32 = 0x0403_4b50;
 const LOCAL_LEN: u64 = 30;
@@ -177,15 +179,7 @@ impl<'a> RemoteZip<'a> {
             let part_end = part_start + part.size;
             let (from, to) = (start.max(part_start), end.min(part_end));
             if from < to {
-                let range = format!("bytes={}-{}", from - part_start, to - part_start - 1);
-                let response = Request::get(&part.url)
-                    .header("Range", range)
-                    .send()?
-                    .check()?;
-                if response.body.len() as u64 != to - from {
-                    bail!("{} ignored the byte range", part.url);
-                }
-                bytes.extend_from_slice(&response.body);
+                bytes.extend(read_range(&part.url, from - part_start, to - from)?);
             }
             part_start = part_end;
         }
