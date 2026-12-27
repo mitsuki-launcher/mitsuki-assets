@@ -92,9 +92,10 @@ impl GameModule for LevelInfinite {
             &inside(&game.exe),
         ]
         .map(str::to_string);
+        let blocked = config.blocked_hosts.join(",");
         Ok(Effect {
             args: args.into(),
-            ..Effect::default()
+            env: [("WINE_BLOCK_HOSTS".to_string(), blocked)].into(),
         })
     }
 

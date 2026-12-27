@@ -20,6 +20,7 @@ pub struct Config {
     pub repo_id: u32,
     pub sail_id: u32,
     pub resources: String,
+    pub blocked_hosts: Vec<String>,
     pub art: Art,
     pub news: Feeds,
 }
