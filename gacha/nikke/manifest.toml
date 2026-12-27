@@ -47,7 +47,6 @@ args = ["${game_args}"]
 
 [options.ask-account]
 label = "Ask for the account every time"
-description = "Shows the Level Infinite sign in on every launch so you can switch accounts"
 env = { SAILPIPE_ASK = "1" }
 
 [actions.sign_in]
