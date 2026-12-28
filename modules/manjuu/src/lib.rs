@@ -6,6 +6,7 @@ use mitsuki_module::anyhow::Result;
 use mitsuki_module::folder;
 use mitsuki_module::packs::Effect;
 use mitsuki_module::plan::{Job, Plan, TextFile};
+use mitsuki_module::prefix::{FolderChanges, PrefixChanges};
 use mitsuki_module::showcase::{Background, News};
 use mitsuki_module::{Abilities, Game, GameModule, InstallSize, Update, export};
 use serde::{Deserialize, Serialize};
@@ -89,6 +90,16 @@ impl GameModule for Manjuu {
 
     fn launch_params(game: &Game, _game_dir: &str) -> Result<Effect> {
         Ok(Api::of(game)?.launch_params())
+    }
+
+    fn prefix_changes(game: &Game) -> Result<PrefixChanges> {
+        Ok(PrefixChanges {
+            user_folder: FolderChanges {
+                folders: Api::of(game)?.user_folders,
+                ..FolderChanges::default()
+            },
+            ..PrefixChanges::default()
+        })
     }
 
     fn background(game: &Game, language: &str) -> Result<Option<Background>> {

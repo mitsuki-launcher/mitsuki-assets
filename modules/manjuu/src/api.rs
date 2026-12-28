@@ -29,6 +29,8 @@ pub struct Api {
     secret_key: String,
     launcher_version: String,
     start_arg: String,
+    #[serde(default)]
+    pub user_folders: Vec<String>,
 }
 
 #[derive(Deserialize)]

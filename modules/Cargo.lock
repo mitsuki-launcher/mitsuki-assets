@@ -500,7 +500,7 @@ dependencies = [
 [[package]]
 name = "mitsuki-module"
 version = "0.1.0"
-source = "git+https://github.com/mitsuki-launcher/mitsuki?rev=86db091caf6f9b719110fab0aaf7aefaffb9d0c0#86db091caf6f9b719110fab0aaf7aefaffb9d0c0"
+source = "git+https://github.com/mitsuki-launcher/mitsuki?rev=007663dcf377256a6f2bfd7ebe6f33143bc15e0f#007663dcf377256a6f2bfd7ebe6f33143bc15e0f"
 dependencies = [
  "anyhow",
  "indexmap",

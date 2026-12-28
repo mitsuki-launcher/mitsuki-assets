@@ -9,7 +9,7 @@ cbc = { version = "0.1", features = ["alloc"] }
 kit = { path = "kit" }
 md-5 = "0.10"
 miniz_oxide = "0.8"
-mitsuki-module = { git = "https://github.com/mitsuki-launcher/mitsuki", rev = "86db091caf6f9b719110fab0aaf7aefaffb9d0c0" }
+mitsuki-module = { git = "https://github.com/mitsuki-launcher/mitsuki", rev = "007663dcf377256a6f2bfd7ebe6f33143bc15e0f" }
 prost = "0.13"
 ruzstd = "0.9.1"
 serde = { version = "1", features = ["derive"] }

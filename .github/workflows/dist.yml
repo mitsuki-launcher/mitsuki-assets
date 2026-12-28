@@ -40,6 +40,7 @@ jobs:
           mkdir -p _dist/modules
           cp -r gacha runtime LICENSE _dist/
           cp modules/target/wasm32-unknown-unknown/release/*.wasm _dist/modules/
+          echo "commit = \"${GITHUB_SHA::7}\"" >> _dist/gacha/index.toml
 
       - name: Push dist
         working-directory: _dist
