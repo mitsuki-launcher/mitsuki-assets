@@ -48,6 +48,7 @@ channel_code = "C500"
 sub_channel_code = "SC500"
 secret_key = "13236ff1-87c6-4331-9175-7b7bcaba7942"
 launcher_version = "1.0.2.2"
+user_folders = ["AppData/Roaming/Azurpromilia_TC"]
 
 [editions.bilibili]
 extends = "china"
