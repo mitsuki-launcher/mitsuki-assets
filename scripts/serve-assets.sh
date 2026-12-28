@@ -44,6 +44,7 @@ rm -rf "$OUT"
 mkdir -p "$OUT/modules"
 cp -r "$ROOT/gacha" "$ROOT/runtime" "$OUT/"
 cp "$ROOT"/modules/target/wasm32-unknown-unknown/release/*.wasm "$OUT/modules/"
+echo "commit = \"local $(git -C "$ROOT" describe --always --dirty)\"" >> "$OUT/gacha/index.toml"
 
 LOCAL="fetch_url = \"http://127.0.0.1:$PORT\""
 SETTINGS="${MITSUKI_ROOT:-${XDG_CONFIG_HOME:-$HOME/.config}/mitsuki}/settings.toml"
